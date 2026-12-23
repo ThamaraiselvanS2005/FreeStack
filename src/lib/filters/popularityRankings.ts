@@ -770,6 +770,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'copyhop-artifact-debugger',
     'difftape-git-diff-animation',
     '1ndependence-supplier-csv-checker',
+    'prism-a11y-l10n-scanner',
   ],
 
   'security-networking': [
